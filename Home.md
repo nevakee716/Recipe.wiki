@@ -6,8 +6,7 @@ Using angular, angular material
 Install node, then use npm --install, then npm run start
 
 # Backend
-Using springBoot
-Using IntelliJ as builder tool
+Using Java springBoot, JPA and IntelliJ as builder tool
 
 # DB
 Set to use a postgres DB
