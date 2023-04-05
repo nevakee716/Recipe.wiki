@@ -1,16 +1,16 @@
-Recipe
+# Recipe
 
 By default when starting the app, it will create on user (admin password admin), some ingredients and some keywords
 
-Frontend : 
+# Frontend : 
 
 Using angular, angular material
 
 
-Backend : 
+# Backend : 
 
 Using springBoot
 
 
-DB : 
+# DB : 
 Set to use a postgres DB
